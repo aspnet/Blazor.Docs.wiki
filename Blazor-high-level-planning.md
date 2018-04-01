@@ -1,6 +1,4 @@
-# Blazor high-level planning
-
-## Outline
+# Outline
 
 **BOLD** topics written for 0.2.0 release.
 Sections marked \* (asterisk) written for 0.2.0 release.
@@ -54,7 +52,7 @@ Sections marked \* (asterisk) written for 0.2.0 release.
   * [ ] Troubleshoot Blazor
     * [ ] Blazor common errors reference
 
-## Notes
+# Notes
 
 * Blazor topics titles will contain "Blazor" as the technology name (and not "ASP.NET Core"). Where possible, the name will be prefixed to the content name (e.g., "Blazor components", "Blazor Security," "Blazor Routing"). In some cases, "Blazor" works better inline (e.g, "Build a Blazor app with Visual Studio"). Links within topics won't include "Blazor" (e.g., "To learn more, see the \[Components](xref:xxxx) topic.").
 * No doc stubs
@@ -64,7 +62,7 @@ Sections marked \* (asterisk) written for 0.2.0 release.
 * Release notes will be maintained in the Blazor repo
 * FAQ will be maintained in the Blazor repo Wiki
 
-## Initial topics
+# Initial topics
 
 1. ASP.NET Core Blazor (landing page)
 1. Introduction to Blazor: Index
