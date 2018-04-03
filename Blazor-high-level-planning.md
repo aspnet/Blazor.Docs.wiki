@@ -22,7 +22,7 @@ Sections marked \* (asterisk) written for 0.2.0 release.
     - Routing\*
     - Built-in Blazor components
       * NavLink
-  * [ ] **Blazor layouts** (Index topic to hold all initial content)
+  * [ ] **Blazor layouts**
     - Defining layouts\*
     - Using layouts\*
   * [ ] **Dependency injection in Blazor**
