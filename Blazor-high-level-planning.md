@@ -4,7 +4,7 @@
 Sections marked \* (asterisk) written for 0.2.0 release.
 
 * [ ] **ASP.NET Core Blazor** (landing page; content: TOC, define & describe Blazor, link out .NET site *Get started* (set up) content; docs issues, filing bugs/suggestions in Blazor repo, link repo release notes)
-  * [ ] **Build your first Blazor app** (one topic (tooling tabs for VS, VS Mac, VSC, CLI); client-server project; downloadable sample)
+  * [ ] **Build your first Blazor app** [one topic (tooling tabs for VS, VS Mac, VSC, CLI); client-server project; downloadable sample]
   * [ ] **Introduction to Blazor** (Ref: [Steve's post](http://blog.stevensanderson.com/2018/02/06/blazor-intro/))
     * [ ] Advanced Blazor concepts (advanced technical content)
   * [ ] **Blazor components** (Index topic to hold all initial content)
