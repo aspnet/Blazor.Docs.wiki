@@ -28,6 +28,11 @@ This is a planning outline. These haven't been strictly ordered. Not everything 
     * NavLink
 * [ ] Routing
 * [ ] Component libraries
+* [ ] Calling web APIs from Blazor
+  - [ ] HttpClient
+  - [ ] JSON helpers
+  - [ ] Setting fetch arguments for the request (see https://github.com/aspnet/Blazor/pull/399#issuecomment-377193365)
+  - [ ] Cross-origin requests
 * [ ] Logging
 * [x] Blazor layouts
   - [x] Defining layouts
@@ -52,6 +57,7 @@ This is a planning outline. These haven't been strictly ordered. Not everything 
   - [x] Hosting in ASP.NET Core
   - [x] Publishing
   - [x] IL trimming
+  - [ ] Azure App Service hosting
   - [ ] Azure Storage/CDN hosting
   * [ ] Blazor directory structure (https://github.com/aspnet/Blazor/issues/413)
   * [ ] Deployment of Blazor to non-WebAssembly browsers (asm.js)
