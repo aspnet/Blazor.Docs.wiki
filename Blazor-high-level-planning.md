@@ -24,9 +24,8 @@ This is a planning outline. These haven't been strictly ordered. Not everything 
   - [ ] Server-side rendering in code
   - [ ] Base class for a "code-behind" experience
   - [ ] Render fragments
-  - [ ] Built-in Blazor components
-    * NavLink
-* [ ] Routing
+  - [ ] Built-in Blazor components (?)
+* [ ] Routing (including NavLink)
 * [ ] Component libraries
 * [ ] Calling web APIs from Blazor
   - [ ] HttpClient
