@@ -1,6 +1,6 @@
 # Outline
 
-These haven't been strictly ordered.
+This is a planning outline. These haven't been strictly ordered. Not everything in the outline is available at this time. 
 
 * [x] Blazor (landing page)
 * [x] Get started
