@@ -1,5 +1,7 @@
 # Outline
 
+These haven't been strictly ordered.
+
 * [x] Blazor (landing page)
 * [x] Get started
 * [x] Build your first Blazor app
