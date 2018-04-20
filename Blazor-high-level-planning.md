@@ -34,8 +34,7 @@
   - [x] Configuring services
   - [x] Resolving services
   - [x] Built-in services
-* [ ] Blazor app and component life cycle
-  - StateHasChanged
+* [ ] Blazor app and component life cycle (include StateHasChanged)
 * [ ] JavaScript and TypeScript interop in Blazor (e.g., https://github.com/aspnet/Blazor/issues/348)
 * [ ] Blazor app and session state (https://github.com/aspnet/Blazor/pull/205)
 * [ ] Test and debug Blazor apps
