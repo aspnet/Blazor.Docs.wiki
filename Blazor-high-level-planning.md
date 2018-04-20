@@ -1,34 +1,39 @@
 # Outline
 
-**BOLD** topics written for 0.2.0 release.
-Sections marked \* (asterisk) written for 0.2.0 release.
-
-* [ ] **ASP.NET Core Blazor** (landing page; content: TOC, define & describe Blazor, link out .NET site *Get started* (set up) content; docs issues, filing bugs/suggestions in Blazor repo, link repo release notes)
-* [ ] **Build your first Blazor app** [one topic (tooling tabs for VS, VS Mac, VSC, CLI); client-server project; downloadable sample]
-* [ ] **Introduction to Blazor** (Ref: [Steve's post](http://blog.stevensanderson.com/2018/02/06/blazor-intro/))
+* [x] Blazor (landing page)
+* [x] Get started
+* [x] Build your first Blazor app
+* [x] Introduction to Blazor
   * [ ] Advanced Blazor concepts (advanced technical content)
-* [ ] **Blazor components** (Index topic to hold all initial content)
-  - Using Razor\*
-  - Server-side rendering in code
-  - Inline vs code behind\*
-  - Event handling\*
-  - Data binding and validation\*
-  - Rendering child content\* (later, render fragments)
-  - Building reusable component libraries
-  - Logging
-  - Error handling
-  - Providing parameters\*
-  - Specifying child content\*
-  - Routing\*
-  - Built-in Blazor components
+  * [x] FAQ
+* [x] Blazor components
+  - [x] Component classes
+  - [x] Using components
+  - [x] Component parameters
+  - [x] Child content
+  - [x] Data binding
+  - [x] Event handling
+  - [x] Lifecycle methods
+  - [x] Component disposal with IDisposable
+  - [x] Routing
+  - [x] Route parameters
+  - [x] JavaScript/TypeScript interop
+  - [x] Razor support
+  - [ ] Server-side rendering in code
+  - [ ] Base class for a "code-behind" experience
+  - [ ] Render fragments
+  - [ ] Built-in Blazor components
     * NavLink
-* [ ] **Blazor layouts**
-  - Defining layouts\*
-  - Using layouts\*
-* [ ] **Dependency injection in Blazor**
-  - Configuring services\*
-  - Resolving services\*
-  - Built-in services\*
+* [ ] Routing
+* [ ] Component libraries
+* [ ] Logging
+* [x] Blazor layouts
+  - [x] Defining layouts
+  - [x] Using layouts
+* [x] Dependency injection in Blazor
+  - [x] Configuring services
+  - [x] Resolving services
+  - [x] Built-in services
 * [ ] Blazor app and component life cycle
   - StateHasChanged
 * [ ] JavaScript and TypeScript interop in Blazor (e.g., https://github.com/aspnet/Blazor/issues/348)
@@ -40,14 +45,16 @@ Sections marked \* (asterisk) written for 0.2.0 release.
 * [ ] Blazor security
 * [ ] Blazor performance
 * [ ] Blazor analytics
-* [ ] **Host and deploy Blazor**
-  - Link *Servers*, *Hosting*, and *Host and deploy* topics in ASP.NET Core docs to cover server-side deployment
-  - Standalone deployments\* (if needed, notes on Azure CDN, file server, GitHub Pages)
-  - Hosting in ASP.NET Core\*
-  - Publishing\*
-  - IL trimming\*
+* [x] Host and deploy Blazor
+  - [x] Link *Servers*, *Hosting*, and *Host and deploy* topics in ASP.NET Core docs to cover server-side deployment
+  - [x] Standalone deployments
+  - [x] Hosting in ASP.NET Core
+  - [x] Publishing
+  - [x] IL trimming
+  - [ ] Azure Storage/CDN hosting
   * [ ] Blazor directory structure (https://github.com/aspnet/Blazor/issues/413)
   * [ ] Deployment of Blazor to non-WebAssembly browsers (asm.js)
+* [ ] Error handling (requires further deliberation)
 * [ ] Troubleshoot Blazor
   * [ ] Blazor common errors reference
 
@@ -57,16 +64,4 @@ Sections marked \* (asterisk) written for 0.2.0 release.
 * No doc stubs
 * "*Blazor is preview*" INCLUDE notice on every topic
 * No work-in-progress or upcoming features lists
-* Developers land on *Build your first Blazor app* from the .NET site pages
-* Release notes will be maintained in the Blazor repo
-* FAQ will be maintained in the Blazor repo Wiki
-
-# Initial topics
-
-1. ASP.NET Core Blazor (landing page)
-1. Introduction to Blazor: Index
-1. Blazor components: Index
-1. Blazor layouts: Index
-1. Dependency injection in Blazor
-1. Tutorials: index; Build your first Blazor app (4 topic group)
-1. Host and deploy Blazor: Index
+* Release notes to be maintained in the Blazor repo
