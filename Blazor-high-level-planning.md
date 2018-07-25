@@ -54,7 +54,7 @@ This is a planning outline. These haven't been strictly ordered. Not everything 
   - [x] Link *Servers*, *Hosting*, and *Host and deploy* topics in ASP.NET Core docs to cover server-side deployment
   - [x] Standalone deployments
   - [x] Hosting in ASP.NET Core
-  - [x] Publishing
+  - [x] Deployment
   - [x] IL trimming
   - [ ] Azure App Service hosting
   - [ ] Azure Storage/CDN hosting
